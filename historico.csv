@@ -1,4 +1,21 @@
 played_at,track_id,track_name,artistas,album,album_id,album_artista,duration_ms,salvo_em
+2026-12-24T12:10:56.675Z,4JHg4nNYUJQ5HULcCmI18R,What You Know,Two Door Cinema Club,Tourist History,6n8oS6u5qw6xWGT754V1M6,Two Door Cinema Club,189693,2026-12-24T13:24:19.224768+00:00
+2026-12-24T12:10:22.310Z,2KejCKgm7l3uefW9cFt8cH,Nightcall,"Kavinsky, Angèle, Phoenix",Nightcall,05OLq8nG4L5WYZXTfXVYM7,"Kavinsky, Angèle, Phoenix",179306,2026-12-24T13:24:19.224768+00:00
+2026-12-24T12:08:34.069Z,7jwQlYGpOml9ETGre1HqGA,Somebody's Watching Me,Rockwell,Somebody's Watching Me,5RkdTCk60twFkCif5HLHKw,Rockwell,298866,2026-12-24T13:24:19.224768+00:00
+2026-12-24T12:01:16.758Z,4Xhxr7wHI4XygyRZwKCE6w,Only You,"Theophilus London, Tame Impala",Bebey,0KbAuSv6lUxPJsmutMibVd,Theophilus London,215446,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:57:40.771Z,5JWPUEov2wlX7c0jhYZpeB,Lost In Yesterday,Tame Impala,The Slow Rush,31qVWUdRrlb8thMvts0yYL,Tame Impala,249586,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:53:30.732Z,4ercRiJZl8kBm8vfPaNjrl,On Melancholy Hill,Gorillaz,Plastic Beach (Deluxe),4T95uimM0PQNgAkcyLTym0,Gorillaz,233866,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:49:36.331Z,1NXbNEAcPvY5G1xvfN57aA,Dracula,Tame Impala,Deadbeat,5WulAOx9ilWy1h8UGZ1gkI,Tame Impala,205308,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:42:55.946Z,73TTpGtSDdXRP8J7loLifZ,Que Beleza,Tim Maia,World Psychedelic Classics 4: Nobody Can Live Forever: The Existential Soul of Tim Maia,59NOU4R72nphHRtwQlGfjJ,Tim Maia,208573,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:39:26.844Z,4XlKmVCdUrFnQnKJvV8sOW,Eu também quero beijar,Pepeu Gomes,Calor Humano,5ZwsLgy1XUPIrijDOQjkkM,Pepeu Gomes,244826,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:34:52.128Z,0aoQV1TuaTrcpJaMfJ3wgj,"Alegria, Alegria - Remastered 2006",Caetano Veloso,Caetano Veloso,3idXLXoZDLQyxAHF97yguf,Caetano Veloso,168213,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:32:03.343Z,2vlaOc3YYt7WLYIYxoJgYB,Você Não Entende Nada,Gal Costa,Divino Maravilhoso - Gal Costa Interpreta Caetano Veloso,0g95IMqM1BNSjYWwHEW0FZ,Gal Costa,230493,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:28:12.446Z,71L8EDqOdFU3woxCMVj11B,Mesmo Que Seja Eu,Marina Lima,Fullgás,3CgjFI4cjXwJEf7EQaXJQP,Marina Lima,278160,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:23:33.744Z,4NzY5auu3oohqRKDPZxKEF,Refazenda,Gilberto Gil,Refazenda,1hoogSOvsrpNEEycTHaqmX,Gilberto Gil,190133,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:20:23.102Z,6WohVJvZ6RYmYN8Nxl9VHa,Os Alquimistas Estão Chegando Os Alquimistas,Jorge Ben Jor,A Tabua De Esmeralda,5rcMJNWebtl2r2S18Je1A0,Jorge Ben Jor,195266,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:17:07.344Z,6VeAUISn8bNaW4OUa2oWi2,Azul,Gal Costa,Minha Voz,6DPcjdQnwOicjXIk8rAnxY,Gal Costa,223800,2026-12-24T13:24:19.224768+00:00
+2026-12-24T11:13:23.045Z,1SBLw71ANBi1XNULej9mdt,Sonho Meu,"Maria Bethânia, Gal Costa",Alibi,4KOZWl6BLZAVUZXPJ6cbZO,Maria Bethânia,183333,2026-12-24T13:24:19.224768+00:00
+2026-12-23T21:45:41.472Z,701HcsNuBdvsyHakam2yqq,Tudo outra vez,Belchior,Belchior ou era uma vez um homem e seu tempo,5GjRzygj2zscprD7zPYSt0,Belchior,220269,2026-12-24T13:24:19.224768+00:00
 2026-12-23T21:45:22.552Z,1FONqQEarIVOE7QmU2JEfB,Ovelha Negra - Ao Vivo,Rita Lee,Acústico (Live),2bMTuolrlzBvZIXBzfxw1s,Rita Lee,390560,2026-12-23T23:58:49.120339+00:00
 2026-12-23T21:34:56.405Z,2ltHN1EsTlBvfIlC7e0XRL,Dois Rios,Skank,Cosmotron,77NWIVF4t4GKefwF2OIldS,Skank,282066,2026-12-23T23:58:49.120339+00:00
 2026-12-23T21:30:13.820Z,0Vjsss5oA9Zkg05lcP7DP2,Como Dois Animais,Alceu Valença,20 Grandes Sucessos De Alceu Valença,5zSPeLOror6UiYeodh4Bs9,Alceu Valença,234066,2026-12-23T23:58:49.120339+00:00
